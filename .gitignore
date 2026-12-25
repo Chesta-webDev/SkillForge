@@ -17,3 +17,5 @@ coverage/
 *.bak
 
 *.backup*.js
+
+server/controllers/certficateController.js
