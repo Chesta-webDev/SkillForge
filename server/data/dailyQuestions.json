@@ -1,0 +1,536 @@
+[
+  {
+    "id": "js_001",
+    "skill": "JavaScript",
+    "topic": "Variables",
+    "difficulty": "Easy",
+    "question": "Which keyword allows a block-scoped variable to be reassigned?",
+    "options": ["const", "let", "static", "final"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "js_002",
+    "skill": "JavaScript",
+    "topic": "Arrays",
+    "difficulty": "Medium",
+    "question": "What does [2, 4, 6].map(n => n / 2) return?",
+    "options": ["[2, 4, 6]", "[1, 2, 3]", "6", "[4, 8, 12]"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "js_003",
+    "skill": "JavaScript",
+    "topic": "Closures",
+    "difficulty": "Hard",
+    "question": "What does a closure allow a function to retain access to?",
+    "options": ["Only global variables", "Its lexical environment", "Only constants", "The DOM automatically"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "re_001",
+    "skill": "React",
+    "topic": "Components",
+    "difficulty": "Easy",
+    "question": "What is a React component primarily used for?",
+    "options": ["Representing reusable UI", "Creating database tables", "Starting a server", "Writing SQL queries"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "re_002",
+    "skill": "React",
+    "topic": "State",
+    "difficulty": "Medium",
+    "question": "Which hook is commonly used to manage local component state?",
+    "options": ["useRoute", "useState", "useServer", "useDatabase"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "re_003",
+    "skill": "React",
+    "topic": "Effects",
+    "difficulty": "Hard",
+    "question": "What is the purpose of the cleanup function returned by useEffect?",
+    "options": ["Render the component twice", "Clean up effects such as subscriptions", "Create props", "Replace JSX"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "ht_001",
+    "skill": "HTML",
+    "topic": "Semantic HTML",
+    "difficulty": "Easy",
+    "question": "Which HTML element represents the main content of a page?",
+    "options": ["<footer>", "<main>", "<small>", "<mark>"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "ht_002",
+    "skill": "HTML",
+    "topic": "Forms",
+    "difficulty": "Medium",
+    "question": "Which attribute specifies that a form input must be filled in?",
+    "options": ["checked", "required", "selected", "readonly"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "ht_003",
+    "skill": "HTML",
+    "topic": "Accessibility",
+    "difficulty": "Hard",
+    "question": "Why should an informative image have meaningful alternative text?",
+    "options": ["To increase its file size", "To communicate its information when the image cannot be perceived", "To change its dimensions", "To execute JavaScript"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "cs_001",
+    "skill": "CSS",
+    "topic": "Selectors",
+    "difficulty": "Easy",
+    "question": "Which CSS selector targets an element with id=\"header\"?",
+    "options": [".header", "#header", "header*", "@header"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "cs_002",
+    "skill": "CSS",
+    "topic": "Flexbox",
+    "difficulty": "Medium",
+    "question": "Which Flexbox property aligns items along the main axis?",
+    "options": ["align-content", "justify-content", "font-style", "text-decoration"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "cs_003",
+    "skill": "CSS",
+    "topic": "Layout",
+    "difficulty": "Hard",
+    "question": "In CSS Grid, what does 1fr represent?",
+    "options": ["One fixed pixel", "A fraction of available grid space", "One font size", "One viewport"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "nd_001",
+    "skill": "Node.js",
+    "topic": "Modules",
+    "difficulty": "Easy",
+    "question": "What is Node.js commonly used for?",
+    "options": ["Running JavaScript outside the browser", "Styling HTML only", "Editing images only", "Designing database schemas only"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "nd_002",
+    "skill": "Node.js",
+    "topic": "Asynchronous Programming",
+    "difficulty": "Medium",
+    "question": "Which built-in module provides file system operations in Node.js?",
+    "options": ["http", "fs", "pathonly", "browser"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "nd_003",
+    "skill": "Node.js",
+    "topic": "Events",
+    "difficulty": "Hard",
+    "question": "What is the primary role of the Node.js event loop?",
+    "options": ["Compile CSS", "Coordinate asynchronous callbacks and event processing", "Create HTML elements", "Store permanent database records"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "ex_001",
+    "skill": "Express.js",
+    "topic": "Routing",
+    "difficulty": "Easy",
+    "question": "Which Express method commonly defines a route that handles HTTP GET requests?",
+    "options": ["app.get()", "app.read()", "app.fetchFile()", "app.select()"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "ex_002",
+    "skill": "Express.js",
+    "topic": "Middleware",
+    "difficulty": "Medium",
+    "question": "What does next() commonly do in Express middleware?",
+    "options": ["Close the database", "Pass control to the next middleware or handler", "Restart the server", "Create a frontend component"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "ex_003",
+    "skill": "Express.js",
+    "topic": "Error Handling",
+    "difficulty": "Hard",
+    "question": "How many parameters does the conventional Express error-handling middleware signature have?",
+    "options": ["Two", "Three", "Four", "Five"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "db_001",
+    "skill": "MongoDB",
+    "topic": "Documents",
+    "difficulty": "Easy",
+    "question": "Which format is commonly used to represent MongoDB documents?",
+    "options": ["JSON-like BSON documents", "CSV rows only", "HTML elements", "CSS rules"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "db_002",
+    "skill": "MongoDB",
+    "topic": "Queries",
+    "difficulty": "Medium",
+    "question": "Which method retrieves documents matching a query?",
+    "options": ["find()", "style()", "render()", "compile()"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "db_003",
+    "skill": "MongoDB",
+    "topic": "Aggregation",
+    "difficulty": "Hard",
+    "question": "What is the main purpose of MongoDB's aggregation pipeline?",
+    "options": ["Style documents", "Transform and analyze documents through stages", "Compile JavaScript", "Create CSS layouts"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "sql_001",
+    "skill": "SQL",
+    "topic": "Queries",
+    "difficulty": "Easy",
+    "question": "Which SQL statement retrieves data from a table?",
+    "options": ["SELECT", "PAINT", "DISPLAYHTML", "FETCHCSS"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "sql_002",
+    "skill": "SQL",
+    "topic": "Joins",
+    "difficulty": "Medium",
+    "question": "What does an INNER JOIN return?",
+    "options": ["Only unmatched rows", "Rows with matching join values in both tables", "Every possible row regardless of matching", "Only table names"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "sql_003",
+    "skill": "SQL",
+    "topic": "Grouping",
+    "difficulty": "Hard",
+    "question": "Which clause filters grouped results after aggregate calculations?",
+    "options": ["WHERE", "HAVING", "ORDER BY", "INSERT"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "cpp_001",
+    "skill": "C++",
+    "topic": "Loops",
+    "difficulty": "Easy",
+    "question": "Which loop is guaranteed to execute its body at least once if it is entered normally?",
+    "options": ["for", "while", "do-while", "range-for with an empty range"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "cpp_002",
+    "skill": "C++",
+    "topic": "OOP",
+    "difficulty": "Medium",
+    "question": "Which OOP concept allows a derived class to reuse accessible features of a base class?",
+    "options": ["Inheritance", "Compilation", "Iteration", "Tokenization"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "cpp_003",
+    "skill": "C++",
+    "topic": "Polymorphism",
+    "difficulty": "Hard",
+    "question": "What enables runtime polymorphism in typical C++ class hierarchies?",
+    "options": ["Virtual functions called through a base pointer or reference", "Only global variables", "The sizeof operator", "Preprocessor comments"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "jv_001",
+    "skill": "Java",
+    "topic": "Classes",
+    "difficulty": "Easy",
+    "question": "Which keyword is used to create an object in Java?",
+    "options": ["make", "new", "alloc", "object"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "jv_002",
+    "skill": "Java",
+    "topic": "Inheritance",
+    "difficulty": "Medium",
+    "question": "Which keyword declares that a Java class inherits from another class?",
+    "options": ["implements", "inherits", "extends", "superclass"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "jv_003",
+    "skill": "Java",
+    "topic": "Exceptions",
+    "difficulty": "Hard",
+    "question": "What is the purpose of a finally block in Java exception handling?",
+    "options": ["It normally runs after try/catch for cleanup, with some execution exceptions", "It declares a new class", "It guarantees every exception is ignored", "It creates a thread automatically"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "py_001",
+    "skill": "Python",
+    "topic": "Data Types",
+    "difficulty": "Easy",
+    "question": "Which Python type represents a sequence that cannot be changed after creation?",
+    "options": ["list", "tuple", "dict", "set"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "py_002",
+    "skill": "Python",
+    "topic": "Comprehensions",
+    "difficulty": "Medium",
+    "question": "What does [x * x for x in range(3)] produce?",
+    "options": ["[0, 1, 4]", "[1, 4, 9]", "[0, 1, 2]", "[3, 3, 3]"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "py_003",
+    "skill": "Python",
+    "topic": "Generators",
+    "difficulty": "Hard",
+    "question": "What does yield do inside a Python generator function?",
+    "options": ["Ends the whole Python process", "Produces a value while preserving generator state for resumption", "Creates a dictionary automatically", "Imports a module"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "dsa_001",
+    "skill": "Data Structures & Algorithms",
+    "topic": "Complexity",
+    "difficulty": "Easy",
+    "question": "What is the time complexity of accessing an array element by index in the usual array model?",
+    "options": ["O(1)", "O(n)", "O(log n)", "O(n squared)"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "dsa_002",
+    "skill": "Data Structures & Algorithms",
+    "topic": "Stacks",
+    "difficulty": "Medium",
+    "question": "Which principle does a stack follow?",
+    "options": ["FIFO", "LIFO", "Random access only", "Sorted order only"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "dsa_003",
+    "skill": "Data Structures & Algorithms",
+    "topic": "Binary Search",
+    "difficulty": "Hard",
+    "question": "What is binary search's time complexity on a sorted array?",
+    "options": ["O(n squared)", "O(n)", "O(log n)", "O(2 to the power n)"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "gh_001",
+    "skill": "Git & GitHub",
+    "topic": "Commits",
+    "difficulty": "Easy",
+    "question": "Which command records staged changes in a new Git commit?",
+    "options": ["git commit", "git style", "git webpage", "git render"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "gh_002",
+    "skill": "Git & GitHub",
+    "topic": "Branches",
+    "difficulty": "Medium",
+    "question": "Why are Git branches useful?",
+    "options": ["They allow separate lines of development", "They automatically fix every bug", "They replace all tests", "They host a database"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "gh_003",
+    "skill": "Git & GitHub",
+    "topic": "Collaboration",
+    "difficulty": "Hard",
+    "question": "What is a common purpose of a pull request on GitHub?",
+    "options": ["Request review and integration of proposed changes", "Delete the repository automatically", "Compile every programming language", "Create a local variable"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "ts_001",
+    "skill": "TypeScript",
+    "topic": "Types",
+    "difficulty": "Easy",
+    "question": "What is TypeScript primarily known for adding to JavaScript?",
+    "options": ["Static type checking", "A replacement for HTML", "A built-in database server", "CSS animations only"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "ts_002",
+    "skill": "TypeScript",
+    "topic": "Interfaces",
+    "difficulty": "Medium",
+    "question": "What is a TypeScript interface commonly used to describe?",
+    "options": ["The expected shape of an object", "The physical location of a server", "CSS colors only", "A database connection"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "ts_003",
+    "skill": "TypeScript",
+    "topic": "Generics",
+    "difficulty": "Hard",
+    "question": "What is a main benefit of TypeScript generics?",
+    "options": ["Reusable code that preserves type information", "Removing all types from a program", "Automatically creating database tables", "Replacing asynchronous functions"],
+    "correctAnswer": 0
+  }
+
+,
+  {
+    "id": "re_004",
+    "skill": "React",
+    "topic": "JSX",
+    "difficulty": "Easy",
+    "question": "Which syntax is used to embed a JavaScript expression inside JSX?",
+    "options": ["{{ expression }}", "{ expression }", "( expression )", "[ expression ]"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "re_005",
+    "skill": "React",
+    "topic": "Props",
+    "difficulty": "Easy",
+    "question": "What are props primarily used for in React?",
+    "options": ["Passing data from parent to child components", "Updating the database", "Creating CSS files", "Starting a server"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "re_006",
+    "skill": "React",
+    "topic": "Rendering Lists",
+    "difficulty": "Easy",
+    "question": "Which JavaScript method is commonly used to render a list of elements in React?",
+    "options": ["filter()", "map()", "reduce()", "join()"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "re_007",
+    "skill": "React",
+    "topic": "Events",
+    "difficulty": "Easy",
+    "question": "Which is the correct way to handle a click event in JSX?",
+    "options": ["onclick='handleClick()'", "onClick={handleClick}", "click={handleClick}", "on-click={handleClick}"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "re_008",
+    "skill": "React",
+    "topic": "Conditional Rendering",
+    "difficulty": "Easy",
+    "question": "Which JavaScript operator is commonly used for conditional rendering when a condition should display an element?",
+    "options": ["&&", "%", "??=", "typeof"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "re_009",
+    "skill": "React",
+    "topic": "Fragments",
+    "difficulty": "Easy",
+    "question": "What is the purpose of React Fragment?",
+    "options": ["To add CSS styling", "To group multiple elements without adding an extra DOM node", "To create a new React root", "To manage component state"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "re_010",
+    "skill": "React",
+    "topic": "State Updates",
+    "difficulty": "Medium",
+    "question": "Why is the functional updater form useful when updating state based on its previous value?",
+    "options": ["It prevents component rendering", "It uses the latest previous state value", "It converts state into props", "It removes the need for event handlers"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "re_011",
+    "skill": "React",
+    "topic": "useEffect",
+    "difficulty": "Medium",
+    "question": "When does an effect with an empty dependency array generally run?",
+    "options": ["After every render", "After the initial mount", "Only when props change", "Before the component renders"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "re_012",
+    "skill": "React",
+    "topic": "Keys",
+    "difficulty": "Medium",
+    "question": "Why should list items have stable unique keys in React?",
+    "options": ["To help React identify items between renders", "To automatically sort the list", "To prevent all state updates", "To apply unique CSS styles"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "re_013",
+    "skill": "React",
+    "topic": "Controlled Components",
+    "difficulty": "Medium",
+    "question": "In a controlled input component, where is the input value usually stored?",
+    "options": ["Only in the DOM", "In React state", "In a CSS variable", "In the browser URL"],
+    "correctAnswer": 1
+  },
+  {
+    "id": "re_014",
+    "skill": "React",
+    "topic": "useRef",
+    "difficulty": "Medium",
+    "question": "What happens when you update the current property of a useRef object?",
+    "options": ["The component always re-renders", "The component automatically unmounts", "It does not trigger a re-render by itself", "All props are reset"],
+    "correctAnswer": 2
+  },
+  {
+    "id": "re_015",
+    "skill": "React",
+    "topic": "Component Lifecycle",
+    "difficulty": "Medium",
+    "question": "What does the cleanup function in useEffect help prevent?",
+    "options": ["Memory leaks from subscriptions or timers that are not cleaned up", "All component re-renders", "All prop changes", "JSX compilation"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "re_016",
+    "skill": "React",
+    "topic": "State Batching",
+    "difficulty": "Hard",
+    "question": "In React, what is the main benefit of batching multiple state updates?",
+    "options": ["It combines updates to reduce unnecessary renders", "It permanently stores state in the database", "It prevents event handlers from running", "It converts state into local variables"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "re_017",
+    "skill": "React",
+    "topic": "useMemo",
+    "difficulty": "Hard",
+    "question": "What is the primary purpose of useMemo?",
+    "options": ["To memoize a calculated value between renders", "To directly update the DOM", "To create a new component on every render", "To replace useState in every situation"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "re_018",
+    "skill": "React",
+    "topic": "useCallback",
+    "difficulty": "Hard",
+    "question": "What does useCallback return?",
+    "options": ["A memoized function reference", "A new DOM element", "A promise that resolves after rendering", "A component state object"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "re_019",
+    "skill": "React",
+    "topic": "Reconciliation",
+    "difficulty": "Hard",
+    "question": "What is React reconciliation primarily responsible for?",
+    "options": ["Comparing rendered element trees to determine necessary DOM updates", "Connecting React directly to MongoDB", "Compiling CSS into JavaScript", "Handling HTTP requests"],
+    "correctAnswer": 0
+  },
+  {
+    "id": "re_020",
+    "skill": "React",
+    "topic": "State Immutability",
+    "difficulty": "Hard",
+    "question": "Why should an object stored in React state generally be updated immutably?",
+    "options": ["To preserve predictable state updates and allow React to detect reference changes", "To prevent objects from containing properties", "To make every update synchronous", "To avoid using JavaScript objects"],
+    "correctAnswer": 0
+  }
+
+]

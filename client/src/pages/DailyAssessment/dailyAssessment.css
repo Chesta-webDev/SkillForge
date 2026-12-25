@@ -1,0 +1,352 @@
+
+/* Main page */
+.daily-page {
+  width: 100%;
+  max-width: none;
+  min-height: 100vh;
+  margin: 0;
+  padding: 32px 5%;
+  box-sizing: border-box;
+  color: #eef3ff;
+  background: #070e1b;
+}
+
+/* Header and question cards */
+.daily-header,
+.daily-question {
+  background: #0d1728;
+  border: 1px solid #253653;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 18px;
+}
+
+.daily-header > span,
+.daily-question-top {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  color: #a99aff;
+}
+
+.daily-header h1 {
+  margin: 10px 0;
+  font-size: 28px;
+}
+
+.daily-header p {
+  color: #a8bbd8;
+  line-height: 1.6;
+}
+
+.daily-meta {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+
+.daily-meta span,
+.daily-question-top span {
+  background: #17243a;
+  border-radius: 999px;
+  padding: 7px 10px;
+  font-size: 12px;
+}
+
+.daily-question-top {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.daily-question h2 {
+  font-size: 18px;
+  line-height: 1.55;
+  margin: 20px 0;
+}
+
+.daily-question pre {
+  white-space: pre-wrap;
+  background: #070e1b;
+  border-radius: 10px;
+  padding: 14px;
+  overflow: auto;
+  color: #dbeafe;
+}
+
+/* Question type label */
+.daily-question-type {
+  display: inline-block;
+  margin: 12px 0;
+  padding: 7px 11px;
+  border-radius: 7px;
+  background: rgba(139, 92, 246, 0.12);
+  color: #a78bfa;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+}
+
+/* MCQ options */
+.daily-options {
+  display: grid;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.daily-options label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  border: 1px solid #263650;
+  border-radius: 10px;
+  padding: 15px;
+  cursor: pointer;
+  color: #d6e1f5;
+  background: #101c30;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.daily-options label:hover {
+  border-color: #8b5cf6;
+  background: #17233d;
+}
+
+.daily-options label.selected {
+  border-color: #8b5cf6;
+  background: #1a2140;
+}
+
+.daily-options input {
+  margin-top: 4px;
+  accent-color: #8b5cf6;
+  flex-shrink: 0;
+}
+
+.daily-options label span {
+  font-weight: 700;
+  color: #a99aff;
+}
+
+/* Coding and debugging section */
+.daily-code-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.daily-field-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #dbeafe;
+}
+
+.daily-language-select {
+  width: 100%;
+  max-width: 260px;
+  padding: 11px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 8px;
+  background: #10152a;
+  color: #fff;
+}
+
+.daily-code-editor {
+  width: 100%;
+  min-height: 240px;
+  resize: vertical;
+  padding: 16px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  border-radius: 10px;
+  background: #080b18;
+  color: #e2e8f0;
+  font-family: Consolas, monospace;
+  font-size: 14px;
+  line-height: 1.6;
+  tab-size: 2;
+}
+
+.daily-code-editor:focus,
+.daily-language-select:focus {
+  outline: 2px solid #8b5cf6;
+  outline-offset: 2px;
+}
+
+.daily-code-hint,
+.daily-question-status {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+/* Answer feedback */
+.daily-answer-feedback {
+  margin-top: 16px;
+  padding: 14px;
+  border-radius: 8px;
+  background: rgba(139, 92, 246, 0.08);
+  border: 1px solid rgba(139, 92, 246, 0.2);
+}
+
+.daily-answer-feedback strong {
+  color: #a78bfa;
+}
+
+.daily-answer-feedback p {
+  color: #a9bddb;
+  line-height: 1.6;
+}
+
+/* Question status */
+.daily-question-status {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid #253653;
+}
+
+/* Sticky submit section */
+.daily-submit {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px;
+  background: #091120;
+  border: 1px solid #263650;
+  border-radius: 14px;
+  z-index: 5;
+}
+
+.daily-submit span {
+  color: #a9bddb;
+  font-size: 14px;
+}
+
+.daily-submit button,
+.daily-page > button {
+  background: linear-gradient(90deg, #8755f7, #4f6ef7);
+  border: 0;
+  border-radius: 10px;
+  padding: 13px 18px;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.2s;
+}
+
+.daily-submit button:hover,
+.daily-page > button:hover {
+  transform: translateY(-1px);
+}
+
+.daily-submit button:disabled {
+  opacity: 0.6;
+  cursor: wait;
+  transform: none;
+}
+
+/* Error message */
+.daily-alert {
+  background: #3a1d2b;
+  color: #ffd9e3;
+  border: 1px solid #774057;
+  padding: 14px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+}
+
+/* Tablet and mobile */
+@media (max-width: 650px) {
+  .daily-page {
+    padding: 12px;
+    margin: 12px auto;
+  }
+
+  .daily-header,
+  .daily-question {
+    padding: 16px;
+  }
+
+  .daily-header h1 {
+    font-size: 23px;
+  }
+
+  .daily-question h2 {
+    font-size: 16px;
+  }
+
+  .daily-question-top {
+    flex-direction: column;
+  }
+
+  .daily-submit {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .daily-submit button {
+    width: 100%;
+  }
+
+  .daily-language-select {
+    max-width: 100%;
+  }
+
+  .daily-code-editor {
+    min-height: 200px;
+    font-size: 12px;
+  }
+  /* Daily Assessment Run Code */
+.daily-run-controls {
+  display: flex;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.daily-run-button {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.daily-run-button:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+.daily-run-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.daily-run-output {
+  margin-top: 16px;
+  padding: 14px;
+  background: #111827;
+  border: 1px solid #374151;
+  border-radius: 10px;
+  color: #e5e7eb;
+}
+
+.daily-run-output-title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.daily-run-output pre {
+  white-space: pre-wrap;
+  overflow-x: auto;
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 0;
+}
+}

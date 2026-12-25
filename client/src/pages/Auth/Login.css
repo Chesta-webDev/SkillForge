@@ -1,0 +1,991 @@
+/* =========================================================
+   SKILLFORGE LOGIN
+   ========================================================= */
+
+.sf-login-page {
+  min-height: 100vh;
+
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+
+  background: #ffffff;
+
+  color: #18294f;
+
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    sans-serif;
+}
+
+
+/* =========================================================
+   LEFT VISUAL SECTION
+   ========================================================= */
+
+.sf-login-visual {
+  position: relative;
+
+  min-height: 100vh;
+
+  padding: 42px 55px;
+
+  overflow: hidden;
+
+  background:
+    radial-gradient(
+      circle at 70% 35%,
+      rgba(113, 91, 236, 0.2),
+      transparent 30%
+    ),
+    radial-gradient(
+      circle at 20% 80%,
+      rgba(61, 154, 224, 0.13),
+      transparent 30%
+    ),
+    #10172d;
+
+  color: white;
+}
+
+
+/* =========================================================
+   BACKGROUND GLOWS
+   ========================================================= */
+
+.sf-login-glow {
+  position: absolute;
+
+  border-radius: 50%;
+
+  filter: blur(80px);
+
+  pointer-events: none;
+}
+
+.glow-one {
+  width: 300px;
+  height: 300px;
+
+  top: 15%;
+  right: 5%;
+
+  background: rgba(99, 75, 240, 0.18);
+}
+
+.glow-two {
+  width: 250px;
+  height: 250px;
+
+  bottom: 5%;
+  left: -100px;
+
+  background: rgba(52, 148, 218, 0.12);
+}
+
+
+/* =========================================================
+   BRAND
+   ========================================================= */
+
+.sf-login-brand {
+  position: relative;
+  z-index: 5;
+
+  display: inline-flex;
+  align-items: center;
+
+  gap: 11px;
+
+  color: white;
+
+  text-decoration: none;
+}
+
+.sf-brand-symbol {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 11px;
+
+  background:
+    linear-gradient(
+      135deg,
+      #6352ed,
+      #5d9cea
+    );
+
+  font-size: 19px;
+  font-weight: 900;
+
+  box-shadow:
+    0 8px 25px rgba(92, 79, 225, 0.35);
+}
+
+.sf-login-brand strong {
+  display: block;
+
+  font-size: 17px;
+
+  letter-spacing: -0.4px;
+}
+
+.sf-login-brand span {
+  display: block;
+
+  margin-top: 2px;
+
+  color: rgba(255, 255, 255, 0.5);
+
+  font-size: 8px;
+}
+
+
+/* =========================================================
+   LEFT CONTENT
+   ========================================================= */
+
+.sf-visual-content {
+  position: relative;
+  z-index: 3;
+
+  max-width: 520px;
+
+  margin-top: 125px;
+}
+
+.sf-small-label {
+  margin-bottom: 17px;
+
+  color: #8c91ff;
+
+  font-size: 9px;
+  font-weight: 800;
+
+  letter-spacing: 2px;
+}
+
+.sf-visual-content h1 {
+  margin: 0;
+
+  font-size: clamp(45px, 5vw, 68px);
+
+  line-height: 1.02;
+
+  letter-spacing: -3px;
+
+  font-weight: 800;
+}
+
+.sf-visual-content h1 span {
+  color: #8275f3;
+
+  font-style: italic;
+}
+
+.sf-visual-content > p {
+  max-width: 480px;
+
+  margin: 25px 0 38px;
+
+  color: rgba(231, 235, 250, 0.63);
+
+  font-size: 13px;
+
+  line-height: 1.75;
+}
+
+
+/* =========================================================
+   JOURNEY
+   ========================================================= */
+
+.sf-login-journey {
+  position: relative;
+
+  display: grid;
+
+  gap: 19px;
+
+  padding-left: 5px;
+}
+
+.sf-journey-line {
+  position: absolute;
+
+  top: 19px;
+  bottom: 19px;
+  left: 20px;
+
+  width: 1px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #7467e9,
+      rgba(116, 103, 233, 0.1)
+    );
+}
+
+.sf-journey-step {
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+}
+
+.sf-step-icon {
+  width: 31px;
+  height: 31px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid rgba(255, 255, 255, 0.13);
+
+  border-radius: 50%;
+
+  background: #171f39;
+
+  color: #858da8;
+
+  font-size: 10px;
+}
+
+.sf-journey-step.active .sf-step-icon {
+  border-color: #7569ef;
+
+  background: #6354e7;
+
+  color: white;
+
+  box-shadow:
+    0 0 0 5px rgba(99, 84, 231, 0.12);
+}
+
+.sf-journey-step strong {
+  display: block;
+
+  color: #ffffff;
+
+  font-size: 11px;
+}
+
+.sf-journey-step span {
+  display: block;
+
+  margin-top: 3px;
+
+  color: rgba(225, 230, 246, 0.48);
+
+  font-size: 8px;
+}
+
+
+/* =========================================================
+   FLOATING SKILL CARD
+   ========================================================= */
+
+.sf-login-floating-card {
+  position: absolute;
+
+  z-index: 4;
+
+  right: 8%;
+
+  bottom: 13%;
+
+  width: 245px;
+
+  padding: 17px;
+
+  border: 1px solid rgba(255, 255, 255, 0.11);
+
+  border-radius: 14px;
+
+  background:
+    rgba(255, 255, 255, 0.065);
+
+  backdrop-filter: blur(16px);
+
+  box-shadow:
+    0 25px 60px rgba(0, 0, 0, 0.25);
+
+  transform: rotate(3deg);
+}
+
+.sf-floating-header {
+  display: flex;
+  align-items: center;
+
+  gap: 9px;
+}
+
+.sf-floating-dot {
+  width: 27px;
+  height: 27px;
+
+  border-radius: 8px;
+
+  background: rgba(106, 91, 238, 0.25);
+
+  border: 1px solid rgba(130, 116, 255, 0.25);
+}
+
+.sf-floating-header strong {
+  display: block;
+
+  color: white;
+
+  font-size: 10px;
+}
+
+.sf-floating-header small {
+  display: block;
+
+  margin-top: 2px;
+
+  color: rgba(255, 255, 255, 0.45);
+
+  font-size: 7px;
+}
+
+.sf-floating-header b {
+  margin-left: auto;
+
+  color: #9b91ff;
+
+  font-size: 13px;
+}
+
+.sf-floating-progress {
+  height: 5px;
+
+  margin: 17px 0 9px;
+
+  overflow: hidden;
+
+  border-radius: 20px;
+
+  background: rgba(255, 255, 255, 0.08);
+}
+
+.sf-floating-progress span {
+  display: block;
+
+  height: 100%;
+
+  border-radius: inherit;
+
+  background:
+    linear-gradient(
+      90deg,
+      #6757e9,
+      #66a9e9
+    );
+}
+
+.sf-floating-footer {
+  display: flex;
+
+  justify-content: space-between;
+
+  color: rgba(255, 255, 255, 0.4);
+
+  font-size: 7px;
+}
+
+.sf-floating-footer span:last-child {
+  color: #8d98ef;
+}
+
+
+/* =========================================================
+   DECORATIONS
+   ========================================================= */
+
+.sf-login-decoration {
+  position: absolute;
+
+  border: 1px solid rgba(255, 255, 255, 0.055);
+
+  border-radius: 50%;
+}
+
+.decoration-one {
+  width: 420px;
+  height: 420px;
+
+  right: -230px;
+  top: 8%;
+}
+
+.decoration-two {
+  width: 300px;
+  height: 300px;
+
+  right: -150px;
+  top: 17%;
+}
+
+
+/* =========================================================
+   RIGHT FORM SECTION
+   ========================================================= */
+
+.sf-login-form-section {
+  min-height: 100vh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 50px 40px;
+
+  background: #ffffff;
+}
+
+.sf-login-form-wrapper {
+  width: min(400px, 100%);
+}
+
+
+/* =========================================================
+   MOBILE BRAND
+   ========================================================= */
+
+.sf-mobile-brand {
+  display: none;
+
+  align-items: center;
+
+  gap: 9px;
+
+  margin-bottom: 45px;
+}
+
+.sf-mobile-brand strong {
+  color: #202f55;
+
+  font-size: 17px;
+}
+
+
+/* =========================================================
+   HEADING
+   ========================================================= */
+
+.sf-login-heading > span {
+  color: #6b62dc;
+
+  font-size: 8px;
+  font-weight: 800;
+
+  letter-spacing: 1.7px;
+}
+
+.sf-login-heading h2 {
+  margin: 10px 0 9px;
+
+  color: #172852;
+
+  font-size: 38px;
+
+  line-height: 1.08;
+
+  letter-spacing: -1.7px;
+}
+
+.sf-login-heading h2 em {
+  color: #625be1;
+
+  font-style: italic;
+}
+
+.sf-login-heading p {
+  margin: 0;
+
+  color: #7c869b;
+
+  font-size: 11px;
+
+  line-height: 1.6;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.sf-login-form {
+  margin-top: 30px;
+}
+
+.sf-input-group {
+  margin-bottom: 19px;
+}
+
+.sf-input-group label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  color: #344261;
+
+  font-size: 9px;
+
+  font-weight: 700;
+}
+
+.sf-input-wrapper {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+}
+
+.sf-input-wrapper input {
+  width: 100%;
+
+  height: 47px;
+
+  padding: 0 45px;
+
+  border: 1px solid #e0e5ef;
+
+  border-radius: 8px;
+
+  outline: none;
+
+  background: #fbfcfe;
+
+  color: #24345a;
+
+  font-family: inherit;
+
+  font-size: 11px;
+
+  transition: 0.25s ease;
+}
+
+.sf-input-wrapper input::placeholder {
+  color: #aab1bf;
+}
+
+.sf-input-wrapper input:focus {
+  border-color: #7165e3;
+
+  background: white;
+
+  box-shadow:
+    0 0 0 3px rgba(113, 101, 227, 0.08);
+}
+
+.sf-input-icon {
+  position: absolute;
+
+  left: 16px;
+
+  z-index: 2;
+
+  color: #9ca5b7;
+
+  font-size: 11px;
+
+  pointer-events: none;
+}
+
+
+/* =========================================================
+   PASSWORD
+   ========================================================= */
+
+.sf-password-label {
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+}
+
+.sf-password-label label {
+  margin-bottom: 8px;
+}
+
+.sf-password-label a {
+  margin-bottom: 8px;
+
+  color: #625cda;
+
+  font-size: 8px;
+
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.sf-show-password {
+  position: absolute;
+
+  right: 14px;
+
+  border: none;
+
+  background: transparent;
+
+  color: #6b65d9;
+
+  cursor: pointer;
+
+  font-size: 8px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   LOGIN OPTIONS
+   ========================================================= */
+
+.sf-login-options {
+  margin: -2px 0 20px;
+}
+
+.sf-checkbox {
+  display: inline-flex !important;
+
+  align-items: center;
+
+  gap: 7px;
+
+  margin: 0 !important;
+
+  color: #788297 !important;
+
+  font-size: 8px !important;
+
+  font-weight: 500 !important;
+
+  cursor: pointer;
+}
+
+.sf-checkbox input {
+  display: none;
+}
+
+.sf-checkbox span {
+  width: 13px;
+  height: 13px;
+
+  border: 1px solid #d8deea;
+
+  border-radius: 3px;
+
+  background: white;
+}
+
+.sf-checkbox input:checked + span {
+  border-color: #6256dd;
+
+  background: #6256dd;
+
+  box-shadow:
+    inset 0 0 0 3px white;
+}
+
+
+/* =========================================================
+   LOGIN BUTTON
+   ========================================================= */
+
+.sf-login-button {
+  width: 100%;
+
+  height: 48px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 12px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background:
+    linear-gradient(
+      100deg,
+      #5844df,
+      #7467e7
+    );
+
+  color: white;
+
+  cursor: pointer;
+
+  font-family: inherit;
+
+  font-size: 11px;
+
+  font-weight: 700;
+
+  box-shadow:
+    0 10px 25px rgba(91, 73, 215, 0.2);
+
+  transition: 0.3s ease;
+}
+
+.sf-login-button strong {
+  font-size: 15px;
+
+  font-weight: 400;
+}
+
+.sf-login-button:hover {
+  transform: translateY(-2px);
+
+  box-shadow:
+    0 14px 30px rgba(91, 73, 215, 0.28);
+}
+
+
+/* =========================================================
+   DIVIDER
+   ========================================================= */
+
+.sf-divider {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+
+  justify-content: center;
+
+  margin: 23px 0;
+}
+
+.sf-divider::before {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+  right: 0;
+
+  height: 1px;
+
+  background: #edf0f5;
+}
+
+.sf-divider span {
+  position: relative;
+
+  padding: 0 12px;
+
+  background: white;
+
+  color: #a2a9b7;
+
+  font-size: 7px;
+
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   GOOGLE
+   ========================================================= */
+
+.sf-google-button {
+  width: 100%;
+  min-height: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  margin: 0;
+  cursor: pointer;
+}
+
+.sf-google-button > div {
+  max-width: 100%;
+}
+
+.sf-google-button:hover {
+  background: #fafbfe;
+
+  border-color: #d5dbea;
+}
+
+.sf-google-icon {
+  font-size: 14px;
+
+  font-weight: 800;
+
+  color: #4285f4;
+}
+
+
+/* =========================================================
+   SIGNUP
+   ========================================================= */
+
+.sf-signup-text {
+  margin-top: 23px;
+
+  color: #8992a3;
+
+  font-size: 9px;
+
+  text-align: center;
+}
+
+.sf-signup-text a {
+  margin-left: 5px;
+
+  color: #5d57d7;
+
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+
+/* =========================================================
+   SECURITY
+   ========================================================= */
+
+.sf-login-security {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  gap: 6px;
+
+  margin-top: 30px;
+
+  color: #a0a7b5;
+
+  font-size: 7px;
+
+  text-align: center;
+}
+
+.sf-login-security span {
+  color: #7a70dc;
+
+  font-size: 10px;
+}
+
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 950px) {
+
+  .sf-login-page {
+    grid-template-columns: 0.9fr 1.1fr;
+  }
+
+  .sf-login-visual {
+    padding: 35px;
+  }
+
+  .sf-visual-content {
+    margin-top: 100px;
+  }
+
+  .sf-visual-content h1 {
+    font-size: 48px;
+  }
+
+  .sf-login-floating-card {
+    right: 8%;
+    bottom: 8%;
+
+    transform: scale(0.9) rotate(3deg);
+  }
+
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media (max-width: 760px) {
+
+  .sf-login-page {
+    display: block;
+
+    min-height: 100vh;
+  }
+
+  .sf-login-visual {
+    display: none;
+  }
+
+  .sf-login-form-section {
+    min-height: 100vh;
+
+    padding: 35px 24px;
+
+    align-items: flex-start;
+  }
+
+  .sf-login-form-wrapper {
+    width: min(420px, 100%);
+
+    margin: auto;
+  }
+
+  .sf-mobile-brand {
+    display: flex;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL PHONE
+   ========================================================= */
+
+@media (max-width: 420px) {
+
+  .sf-login-form-section {
+    padding: 28px 19px;
+  }
+
+  .sf-mobile-brand {
+    margin-bottom: 35px;
+  }
+
+  .sf-login-heading h2 {
+    font-size: 32px;
+  }
+
+  .sf-login-form {
+    margin-top: 25px;
+  }
+
+}

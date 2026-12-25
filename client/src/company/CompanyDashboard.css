@@ -1,0 +1,124 @@
+
+.company-dashboard {
+  min-height: 100vh;
+  background: #f5f6fc;
+  padding: 45px 30px;
+  color: #20213a;
+}
+
+.company-dashboard-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.company-dashboard h1 {
+  font-size: 32px;
+  margin: 0 0 10px;
+}
+
+.company-dashboard .dashboard-subtitle {
+  color: #85879a;
+  margin-bottom: 25px;
+}
+
+.company-dashboard .create-job-link {
+  display: inline-block;
+  background: #7051df;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+  font-weight: 600;
+  margin-bottom: 30px;
+}
+
+.company-dashboard .create-job-link:hover {
+  background: #5c3dc9;
+}
+
+.company-dashboard h2 {
+  font-size: 22px;
+  margin-bottom: 18px;
+}
+
+.company-job-card {
+  background: #fff;
+  border: 1px solid #e8e8f0;
+  border-radius: 14px;
+  padding: 24px;
+  margin-bottom: 18px;
+  box-shadow: 0 5px 18px rgba(35, 25, 75, 0.04);
+}
+
+.company-job-card h3 {
+  margin: 0 0 12px;
+  font-size: 20px;
+}
+
+.company-job-card p {
+  color: #73758b;
+  line-height: 1.6;
+}
+
+.company-job-status {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  background: #e5f8ed;
+  color: #16834b;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.company-job-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+.company-job-actions button {
+  border: none;
+  background: #7051df;
+  color: white;
+  padding: 10px 17px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.company-job-actions button:hover {
+  background: #5c3dc9;
+}
+
+.company-job-actions a {
+  color: #7051df;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.company-job-actions a:hover {
+  text-decoration: underline;
+}
+
+.company-dashboard-error {
+  color: #c03939;
+  background: #fff0f0;
+  padding: 12px 15px;
+  border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+  .company-dashboard {
+    padding: 28px 16px;
+  }
+
+  .company-dashboard h1 {
+    font-size: 26px;
+  }
+
+  .company-job-card {
+    padding: 18px;
+  }
+}

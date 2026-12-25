@@ -1,0 +1,1306 @@
+[
+  {
+    "skill": "JavaScript",
+    "topic": "JavaScript Fundamentals",
+    "language": "javascript",
+    "concept": {
+      "question": "Which statement best explains how a closure works in JavaScript?",
+      "options": [
+        {
+          "label": "A. A function remembers its lexical scope",
+          "value": "A function remembers its lexical scope"
+        },
+        {
+          "label": "B. A function always runs asynchronously",
+          "value": "A function always runs asynchronously"
+        },
+        {
+          "label": "C. A variable becomes globally accessible",
+          "value": "A variable becomes globally accessible"
+        },
+        {
+          "label": "D. A function loses access to outer variables",
+          "value": "A function loses access to outer variables"
+        }
+      ],
+      "correctAnswer": "A. A function remembers its lexical scope"
+    },
+    "output": {
+      "question": "What value does the following JavaScript expression print, and why?\nconsole.log(typeof null);",
+      "options": [
+        {
+          "label": "A. null",
+          "value": "null"
+        },
+        {
+          "label": "B. object",
+          "value": "object"
+        },
+        {
+          "label": "C. undefined",
+          "value": "undefined"
+        },
+        {
+          "label": "D. boolean",
+          "value": "boolean"
+        }
+      ],
+      "correctAnswer": "B. object"
+    },
+    "debugMCQ": {
+      "question": "Why does the JavaScript expression 5 == '5' evaluate to true?",
+      "options": [
+        {
+          "label": "A. Both values have the same type",
+          "value": "Both values have the same type"
+        },
+        {
+          "label": "B. Loose equality performs type coercion",
+          "value": "Loose equality performs type coercion"
+        },
+        {
+          "label": "C. Strings cannot be compared",
+          "value": "Strings cannot be compared"
+        },
+        {
+          "label": "D. The number becomes undefined",
+          "value": "The number becomes undefined"
+        }
+      ],
+      "correctAnswer": "B. Loose equality performs type coercion"
+    },
+    "debugCode": {
+      "question": "The code below logs the sum but the function returns undefined. Correct it so the function returns the sum, then verify the printed result.",
+      "starterCode": "function add(a, b) {\n  console.log(a + b);\n}\n\nconsole.log(add(4, 6));"
+    },
+    "coding": {
+      "question": "Write a function that returns the second-largest distinct number in an array.",
+      "starterCode": "function secondLargest(arr) {\n  // Write your solution\n}\n\nconsole.log(secondLargest([4, 9, 2, 9, 7]));",
+      "testCases": [
+        {
+          "input": "[4,9,2,9,7]",
+          "expectedOutput": "7"
+        },
+        {
+          "input": "[5,5,3]",
+          "expectedOutput": "3"
+        }
+      ]
+    },
+    "explanation": {
+      "question": "Explain your second-largest-number solution.",
+      "explanationQuestions": [
+        "How does your solution find the second-largest distinct value?",
+        "What happens when the array contains duplicates?",
+        "What is the time complexity?"
+      ]
+    },
+    "modification": {
+      "question": "Modify your solution to return the third-largest distinct number.",
+      "starterCode": "function thirdLargest(arr) {\n  // Modify your solution\n}",
+      "modificationPrompt": "Handle duplicate values and return the third-largest distinct number.",
+      "testCases": [
+        {
+          "input": "[4,9,2,9,7,6]",
+          "expectedOutput": "6"
+        }
+      ]
+    }
+  },
+  {
+    "skill": "React",
+    "topic": "React Fundamentals",
+    "language": "javascript",
+    "concept": {
+      "question": "Why should each item rendered from a list in React be given a stable, unique key?",
+      "options": [
+        {
+          "label": "A. To help React identify items across renders",
+          "value": "To help React identify items across renders"
+        },
+        {
+          "label": "B. To make every component global",
+          "value": "To make every component global"
+        },
+        {
+          "label": "C. To replace component state",
+          "value": "To replace component state"
+        },
+        {
+          "label": "D. To prevent all re-renders",
+          "value": "To prevent all re-renders"
+        }
+      ],
+      "correctAnswer": "A. To help React identify items across renders"
+    },
+    "output": {
+      "question": "What does the useState(0) Hook return when it is called inside a React function component?",
+      "options": [
+        {
+          "label": "A. Only the number 0",
+          "value": "Only the number 0"
+        },
+        {
+          "label": "B. A state value and its setter",
+          "value": "A state value and its setter"
+        },
+        {
+          "label": "C. A DOM element",
+          "value": "A DOM element"
+        },
+        {
+          "label": "D. A Promise",
+          "value": "A Promise"
+        }
+      ],
+      "correctAnswer": "B. A state value and its setter"
+    },
+    "debugMCQ": {
+      "question": "Why is calling a state setter repeatedly directly inside a React component's render body problematic?",
+      "options": [
+        {
+          "label": "A. It can trigger repeated renders",
+          "value": "It can trigger repeated renders"
+        },
+        {
+          "label": "B. It permanently disables JSX",
+          "value": "It permanently disables JSX"
+        },
+        {
+          "label": "C. It converts state into props",
+          "value": "It converts state into props"
+        },
+        {
+          "label": "D. It automatically unmounts the app",
+          "value": "It automatically unmounts the app"
+        }
+      ],
+      "correctAnswer": "A. It can trigger repeated renders"
+    },
+    "debugCode": {
+      "question": "The component below calls the state setter while rendering instead of in response to a click. Correct the event handler so each click increments the count by one.",
+      "starterCode": "import { useState } from 'react';\n\nexport default function Counter() {\n  const [count, setCount] = useState(0);\n  return <button onClick={setCount(count + 1)}>{count}</button>;\n}"
+    },
+    "coding": {
+      "question": "Create a React counter with increment and decrement buttons.",
+      "starterCode": "import { useState } from 'react';\n\nexport default function Counter() {\n  // Write your solution\n  return <div>{/* Add counter and buttons */}</div>;\n}"
+    },
+    "explanation": {
+      "question": "Explain how your React counter works.",
+      "explanationQuestions": [
+        "What does useState return?",
+        "Why do click handlers use functions?",
+        "What causes the component to re-render?"
+      ]
+    },
+    "modification": {
+      "question": "Modify the counter so its value never falls below zero.",
+      "starterCode": "import { useState } from 'react';\n\nexport default function Counter() {\n  const [count, setCount] = useState(0);\n  // Modify the decrement logic\n  return <div>{count}</div>;\n}",
+      "modificationPrompt": "Add decrement logic that prevents negative values and retain increment behavior."
+    }
+  },
+  {
+    "skill": "HTML",
+    "topic": "Semantic HTML",
+    "language": "html",
+    "concept": {
+      "question": "Which semantic HTML element should be used to group the primary navigation links of a website?",
+      "options": [
+        {
+          "label": "A. <section>",
+          "value": "<section>"
+        },
+        {
+          "label": "B. <nav>",
+          "value": "<nav>"
+        },
+        {
+          "label": "C. <aside>",
+          "value": "<aside>"
+        },
+        {
+          "label": "D. <footer>",
+          "value": "<footer>"
+        }
+      ],
+      "correctAnswer": "B. <nav>"
+    },
+    "output": {
+      "question": "What effect does the required attribute have on a supported HTML form input during form validation?",
+      "options": [
+        {
+          "label": "A. Makes the input read-only",
+          "value": "Makes the input read-only"
+        },
+        {
+          "label": "B. Requires a value before valid submission",
+          "value": "Requires a value before valid submission"
+        },
+        {
+          "label": "C. Hides the input",
+          "value": "Hides the input"
+        },
+        {
+          "label": "D. Sends the form automatically",
+          "value": "Sends the form automatically"
+        }
+      ],
+      "correctAnswer": "B. Requires a value before valid submission"
+    },
+    "debugMCQ": {
+      "question": "How should a label element be associated with its corresponding input element in HTML?",
+      "options": [
+        {
+          "label": "A. Give the label a for value matching the input id",
+          "value": "Give the label a for value matching the input id"
+        },
+        {
+          "label": "B. Give both elements the same class only",
+          "value": "Give both elements the same class only"
+        },
+        {
+          "label": "C. Place the label after the body",
+          "value": "Place the label after the body"
+        },
+        {
+          "label": "D. Remove the input id",
+          "value": "Remove the input id"
+        }
+      ],
+      "correctAnswer": "A. Give the label a for value matching the input id"
+    },
+    "debugCode": {
+      "question": "The form below has a label whose for attribute does not match the input's id. Correct the markup so the label is associated with the email input.",
+      "starterCode": "<form>\n  <label for=\"email\">Email</label>\n  <input type=\"email\" id=\"user-email\" required>\n  <button type=\"submit\">Submit</button>\n</form>"
+    },
+    "coding": {
+      "question": "Create an accessible contact form with name, email and a submit button.",
+      "starterCode": "<!doctype html>\n<html lang=\"en\">\n<head><meta charset=\"UTF-8\"><title>Contact</title></head>\n<body>\n  <!-- Build the form here -->\n</body>\n</html>"
+    },
+    "explanation": {
+      "question": "Explain the accessibility choices in your form.",
+      "explanationQuestions": [
+        "Why should every input have an associated label?",
+        "What does type=\"email\" validate?",
+        "Why is semantic HTML useful?"
+      ]
+    },
+    "modification": {
+      "question": "Modify the contact form to include a required message textarea.",
+      "starterCode": "<form>\n  <label for=\"name\">Name</label>\n  <input id=\"name\" required>\n  <!-- Add the message field -->\n  <button type=\"submit\">Send</button>\n</form>",
+      "modificationPrompt": "Add a properly labelled, required textarea with a unique id."
+    }
+  },
+  {
+    "skill": "CSS",
+    "topic": "CSS Layout",
+    "language": "css",
+    "concept": {
+      "question": "Which CSS Flexbox property controls how items are distributed along the container's main axis?",
+      "options": [
+        {
+          "label": "A. align-items",
+          "value": "align-items"
+        },
+        {
+          "label": "B. justify-content",
+          "value": "justify-content"
+        },
+        {
+          "label": "C. flex-wrap",
+          "value": "flex-wrap"
+        },
+        {
+          "label": "D. align-content",
+          "value": "align-content"
+        }
+      ],
+      "correctAnswer": "B. justify-content"
+    },
+    "output": {
+      "question": "An element has width: 200px and box-sizing: border-box. Which parts are included in that 200px width?",
+      "options": [
+        {
+          "label": "A. Content only",
+          "value": "Content only"
+        },
+        {
+          "label": "B. Content, padding and border",
+          "value": "Content, padding and border"
+        },
+        {
+          "label": "C. Margin only",
+          "value": "Margin only"
+        },
+        {
+          "label": "D. Content and margin only",
+          "value": "Content and margin only"
+        }
+      ],
+      "correctAnswer": "B. Content, padding and border"
+    },
+    "debugMCQ": {
+      "question": "Why can an element with width: 100% overflow its parent when padding or borders are applied?",
+      "options": [
+        {
+          "label": "A. Padding and borders can add to its total width",
+          "value": "Padding and borders can add to its total width"
+        },
+        {
+          "label": "B. CSS cannot use percentages",
+          "value": "CSS cannot use percentages"
+        },
+        {
+          "label": "C. Width automatically creates a grid",
+          "value": "Width automatically creates a grid"
+        },
+        {
+          "label": "D. The browser ignores parent dimensions",
+          "value": "The browser ignores parent dimensions"
+        }
+      ],
+      "correctAnswer": "A. Padding and borders can add to its total width"
+    },
+    "debugCode": {
+      "question": "The CSS below does not place two cards side by side and does not handle narrow screens. Correct it so the cards sit side by side when space allows and wrap on smaller screens.",
+      "starterCode": ".container {\n  display: block;\n  gap: 16px;\n}\n.card {\n  width: 50%;\n}"
+    },
+    "coding": {
+      "question": "Create a responsive two-column card layout that becomes one column on small screens.",
+      "starterCode": ".container {\n  /* Add responsive layout rules */\n}\n.card {\n  padding: 20px;\n  border: 1px solid #ccc;\n}"
+    },
+    "explanation": {
+      "question": "Explain how your responsive layout works.",
+      "explanationQuestions": [
+        "Why did you choose Flexbox or Grid?",
+        "How does your media query change the layout?",
+        "What does box-sizing: border-box do?"
+      ]
+    },
+    "modification": {
+      "question": "Modify the card layout to display three columns on wide screens and one on mobile.",
+      "starterCode": ".container {\n  display: grid;\n  grid-template-columns: repeat(2, 1fr);\n  gap: 16px;\n}",
+      "modificationPrompt": "Use a responsive grid with three columns on wide screens and one on small screens."
+    }
+  },
+  {
+    "skill": "Node.js",
+    "topic": "Node.js Fundamentals",
+    "language": "javascript",
+    "concept": {
+      "question": "What is the primary responsibility of the Node.js event loop?",
+      "options": [
+        {
+          "label": "A. To coordinate asynchronous callbacks and tasks",
+          "value": "To coordinate asynchronous callbacks and tasks"
+        },
+        {
+          "label": "B. To compile every file into Java",
+          "value": "To compile every file into Java"
+        },
+        {
+          "label": "C. To create MongoDB collections automatically",
+          "value": "To create MongoDB collections automatically"
+        },
+        {
+          "label": "D. To make all operations synchronous",
+          "value": "To make all operations synchronous"
+        }
+      ],
+      "correctAnswer": "A. To coordinate asynchronous callbacks and tasks"
+    },
+    "output": {
+      "question": "In CommonJS, what does require('./math') normally do when the module exists and can be loaded?",
+      "options": [
+        {
+          "label": "A. Loads the module's exported value",
+          "value": "Loads the module's exported value"
+        },
+        {
+          "label": "B. Deletes the module",
+          "value": "Deletes the module"
+        },
+        {
+          "label": "C. Starts an HTTP server automatically",
+          "value": "Starts an HTTP server automatically"
+        },
+        {
+          "label": "D. Installs a package",
+          "value": "Installs a package"
+        }
+      ],
+      "correctAnswer": "A. Loads the module's exported value"
+    },
+    "debugMCQ": {
+      "question": "Why can a long-running synchronous loop negatively affect a Node.js server's ability to handle requests?",
+      "options": [
+        {
+          "label": "A. It blocks the event loop",
+          "value": "It blocks the event loop"
+        },
+        {
+          "label": "B. It automatically restarts MongoDB",
+          "value": "It automatically restarts MongoDB"
+        },
+        {
+          "label": "C. It converts callbacks into CSS",
+          "value": "It converts callbacks into CSS"
+        },
+        {
+          "label": "D. It makes the loop run in a separate process",
+          "value": "It makes the loop run in a separate process"
+        }
+      ],
+      "correctAnswer": "A. It blocks the event loop"
+    },
+    "debugCode": {
+      "question": "The file-read callback below uses data without checking whether an error occurred. Fix it so errors are handled and the file contents are printed in uppercase only when reading succeeds.",
+      "starterCode": "const fs = require('node:fs');\n\nfs.readFile('notes.txt', 'utf8', (error, data) => {\n  console.log(data.toUpperCase());\n});"
+    },
+    "coding": {
+      "question": "Create a Node.js HTTP server that responds with 'SkillForge API' at the root path.",
+      "starterCode": "const http = require('node:http');\n\nconst server = http.createServer((req, res) => {\n  // Add response logic\n});\n\nserver.listen(3000);"
+    },
+    "explanation": {
+      "question": "Explain your HTTP server.",
+      "explanationQuestions": [
+        "What does createServer receive?",
+        "What is the purpose of res.end()?",
+        "Why does asynchronous I/O matter in Node.js?"
+      ]
+    },
+    "modification": {
+      "question": "Modify the server to return JSON with a 404 status for unknown routes.",
+      "starterCode": "const http = require('node:http');\nconst server = http.createServer((req, res) => {\n  // Add route handling\n});\nserver.listen(3000);",
+      "modificationPrompt": "Return JSON at the root path and a JSON 404 response for other paths."
+    }
+  },
+  {
+    "skill": "Express.js",
+    "topic": "Express Routing and Middleware",
+    "language": "javascript",
+    "concept": {
+      "question": "In Express.js, what should middleware do when it needs to pass control to the next middleware?",
+      "options": [
+        {
+          "label": "A. Call next() or finish the response",
+          "value": "Call next() or finish the response"
+        },
+        {
+          "label": "B. Call setState()",
+          "value": "Call setState()"
+        },
+        {
+          "label": "C. Restart the server",
+          "value": "Restart the server"
+        },
+        {
+          "label": "D. Delete req and res",
+          "value": "Delete req and res"
+        }
+      ],
+      "correctAnswer": "A. Call next() or finish the response"
+    },
+    "output": {
+      "question": "What does the express.json() middleware do when it is added to an Express application?",
+      "options": [
+        {
+          "label": "A. Parses supported JSON request bodies",
+          "value": "Parses supported JSON request bodies"
+        },
+        {
+          "label": "B. Connects to MongoDB automatically",
+          "value": "Connects to MongoDB automatically"
+        },
+        {
+          "label": "C. Encrypts every response",
+          "value": "Encrypts every response"
+        },
+        {
+          "label": "D. Creates routes from database records",
+          "value": "Creates routes from database records"
+        }
+      ],
+      "correctAnswer": "A. Parses supported JSON request bodies"
+    },
+    "debugMCQ": {
+      "question": "What can go wrong if an Express route handler sends a response and then calls next()?",
+      "options": [
+        {
+          "label": "A. A later handler may try to send another response",
+          "value": "A later handler may try to send another response"
+        },
+        {
+          "label": "B. Express deletes the route",
+          "value": "Express deletes the route"
+        },
+        {
+          "label": "C. The request becomes a GET",
+          "value": "The request becomes a GET"
+        },
+        {
+          "label": "D. The server changes its port",
+          "value": "The server changes its port"
+        }
+      ],
+      "correctAnswer": "A. A later handler may try to send another response"
+    },
+    "debugCode": {
+      "question": "The route below assumes req.body.name exists. Fix it so a missing or invalid name is handled safely before uppercase conversion, and a valid name receives a JSON response.",
+      "starterCode": "const express = require('express');\nconst app = express();\napp.use(express.json());\napp.post('/hello', (req, res) => {\n  res.json({ hello: req.body.name.toUpperCase() });\n});"
+    },
+    "coding": {
+      "question": "Create a GET /api/status route returning JSON {\"status\":\"ok\"}.",
+      "starterCode": "const express = require('express');\nconst app = express();\napp.use(express.json());\n\n// Create the route\n\napp.listen(5000);"
+    },
+    "explanation": {
+      "question": "Explain the request flow in your Express API.",
+      "explanationQuestions": [
+        "What is middleware?",
+        "Why should request data be validated?",
+        "What is the difference between a 400 and a 500 response?"
+      ]
+    },
+    "modification": {
+      "question": "Modify the API to return 400 when the required name is missing.",
+      "starterCode": "app.post('/hello', (req, res) => {\n  // Validate req.body.name\n  res.json({ hello: req.body.name });\n});",
+      "modificationPrompt": "Validate the input before accessing it and return a suitable status code for invalid input."
+    }
+  },
+  {
+    "skill": "MongoDB",
+    "topic": "MongoDB Queries",
+    "language": "javascript",
+    "concept": {
+      "question": "Which MongoDB query operator selects documents where a numeric field is greater than a specified value?",
+      "options": [
+        {
+          "label": "A. $lt",
+          "value": "$lt"
+        },
+        {
+          "label": "B. $gt",
+          "value": "$gt"
+        },
+        {
+          "label": "C. $eq",
+          "value": "$eq"
+        },
+        {
+          "label": "D. $in",
+          "value": "$in"
+        }
+      ],
+      "correctAnswer": "B. $gt"
+    },
+    "output": {
+      "question": "When findOne() finds a matching document, what does it return?",
+      "options": [
+        {
+          "label": "A. A single matching document",
+          "value": "A single matching document"
+        },
+        {
+          "label": "B. Every document in the collection",
+          "value": "Every document in the collection"
+        },
+        {
+          "label": "C. A new database",
+          "value": "A new database"
+        },
+        {
+          "label": "D. Always an array",
+          "value": "Always an array"
+        }
+      ],
+      "correctAnswer": "A. A single matching document"
+    },
+    "debugMCQ": {
+      "question": "Why is using MongoDB's $set operator often safer than replacing an entire document when only a few fields need to change?",
+      "options": [
+        {
+          "label": "A. It changes specified fields without replacing other fields",
+          "value": "It changes specified fields without replacing other fields"
+        },
+        {
+          "label": "B. It deletes all matching documents",
+          "value": "It deletes all matching documents"
+        },
+        {
+          "label": "C. It disables validation permanently",
+          "value": "It disables validation permanently"
+        },
+        {
+          "label": "D. It creates a separate database",
+          "value": "It creates a separate database"
+        }
+      ],
+      "correctAnswer": "A. It changes specified fields without replacing other fields"
+    },
+    "debugCode": {
+      "question": "The Mongoose query below is intended to find users whose age is greater than 18, but its comparison operator is written incorrectly. Correct the query.",
+      "starterCode": "User.find({ age: { gt: 18 } })\n  .then(users => console.log(users))\n  .catch(console.error);"
+    },
+    "coding": {
+      "question": "Write an async Mongoose function that finds all active users and returns them.",
+      "starterCode": "async function getActiveUsers(User) {\n  // Write your solution\n}"
+    },
+    "explanation": {
+      "question": "Explain your MongoDB query.",
+      "explanationQuestions": [
+        "What does the query filter select?",
+        "Why should database errors be handled?",
+        "When could an index improve query performance?"
+      ]
+    },
+    "modification": {
+      "question": "Modify the query to return only the five most recently created active users.",
+      "starterCode": "async function getActiveUsers(User) {\n  return User.find({ active: true });\n}",
+      "modificationPrompt": "Sort by createdAt descending and limit the result to five documents."
+    }
+  },
+  {
+    "skill": "SQL",
+    "topic": "SQL Queries",
+    "language": "sql",
+    "concept": {
+      "question": "Which SQL clause filters grouped rows after aggregate calculations have been performed?",
+      "options": [
+        {
+          "label": "A. WHERE",
+          "value": "WHERE"
+        },
+        {
+          "label": "B. HAVING",
+          "value": "HAVING"
+        },
+        {
+          "label": "C. ORDER BY",
+          "value": "ORDER BY"
+        },
+        {
+          "label": "D. LIMIT",
+          "value": "LIMIT"
+        }
+      ],
+      "correctAnswer": "B. HAVING"
+    },
+    "output": {
+      "question": "In an SQL query, what does COUNT(*) count?",
+      "options": [
+        {
+          "label": "A. Only non-null values in the first column",
+          "value": "Only non-null values in the first column"
+        },
+        {
+          "label": "B. Rows matching the query",
+          "value": "Rows matching the query"
+        },
+        {
+          "label": "C. Only unique rows automatically",
+          "value": "Only unique rows automatically"
+        },
+        {
+          "label": "D. Only numeric values",
+          "value": "Only numeric values"
+        }
+      ],
+      "correctAnswer": "B. Rows matching the query"
+    },
+    "debugMCQ": {
+      "question": "Which SQL query correctly returns departments that have more than five employees?",
+      "options": [
+        {
+          "label": "A. SELECT department FROM employees WHERE COUNT(*) > 5 GROUP BY department;",
+          "value": "SELECT department FROM employees WHERE COUNT(*) > 5 GROUP BY department;"
+        },
+        {
+          "label": "B. SELECT department FROM employees GROUP BY department HAVING COUNT(*) > 5;",
+          "value": "SELECT department FROM employees GROUP BY department HAVING COUNT(*) > 5;"
+        },
+        {
+          "label": "C. SELECT department FROM employees HAVING GROUP BY COUNT(*) > 5;",
+          "value": "SELECT department FROM employees HAVING GROUP BY COUNT(*) > 5;"
+        },
+        {
+          "label": "D. SELECT COUNT(department) FROM employees ORDER BY COUNT(*) > 5;",
+          "value": "SELECT COUNT(department) FROM employees ORDER BY COUNT(*) > 5;"
+        }
+      ],
+      "correctAnswer": "B. SELECT department FROM employees GROUP BY department HAVING COUNT(*) > 5;"
+    },
+    "debugCode": {
+      "question": "The SQL query below is intended to show each department and its employee count, but the GROUP BY clause is incomplete. Correct the query.",
+      "starterCode": "SELECT department, COUNT(*)\nFROM employees\nGROUP BY;"
+    },
+    "coding": {
+      "question": "Write a query to find the second-highest distinct salary from an employees table.",
+      "starterCode": "SELECT salary\nFROM employees\n-- Complete the query"
+    },
+    "explanation": {
+      "question": "Explain how your SQL query finds the second-highest distinct salary.",
+      "explanationQuestions": [
+        "Why does DISTINCT matter?",
+        "How does ordering affect the result?",
+        "What happens if fewer than two distinct salaries exist?"
+      ]
+    },
+    "modification": {
+      "question": "Modify the query to return the third-highest distinct salary.",
+      "starterCode": "SELECT DISTINCT salary\nFROM employees\nORDER BY salary DESC\nLIMIT 1 OFFSET 1;",
+      "modificationPrompt": "Change the query to select the third-highest distinct salary."
+    }
+  },
+  {
+    "skill": "C++",
+    "topic": "C++ Programming",
+    "language": "cpp",
+    "concept": {
+      "question": "What does passing a parameter by reference allow a C++ function to do?",
+      "options": [
+        {
+          "label": "A. Work with the original argument without copying it",
+          "value": "Work with the original argument without copying it"
+        },
+        {
+          "label": "B. Always create a new object",
+          "value": "Always create a new object"
+        },
+        {
+          "label": "C. Convert every value to a pointer",
+          "value": "Convert every value to a pointer"
+        },
+        {
+          "label": "D. Prevent the function from accessing the argument",
+          "value": "Prevent the function from accessing the argument"
+        }
+      ],
+      "correctAnswer": "A. Work with the original argument without copying it"
+    },
+    "output": {
+      "question": "What is printed by this C++ statement, and what is the value of x after it runs?\nint x = 3; cout << x++ << ' ' << x;",
+      "options": [
+        {
+          "label": "A. 3 3",
+          "value": "3 3"
+        },
+        {
+          "label": "B. 4 4",
+          "value": "4 4"
+        },
+        {
+          "label": "C. 3 4",
+          "value": "3 4"
+        },
+        {
+          "label": "D. 4 3",
+          "value": "4 3"
+        }
+      ],
+      "correctAnswer": "C. 3 4"
+    },
+    "debugMCQ": {
+      "question": "Why is returning a reference to a non-static local variable from a C++ function unsafe?",
+      "options": [
+        {
+          "label": "A. The local variable's lifetime ends when the function returns",
+          "value": "The local variable's lifetime ends when the function returns"
+        },
+        {
+          "label": "B. References cannot be returned",
+          "value": "References cannot be returned"
+        },
+        {
+          "label": "C. Local variables are always global",
+          "value": "Local variables are always global"
+        },
+        {
+          "label": "D. The compiler automatically makes it static",
+          "value": "The compiler automatically makes it static"
+        }
+      ],
+      "correctAnswer": "A. The local variable's lifetime ends when the function returns"
+    },
+    "debugCode": {
+      "question": "The function below prints the sum but does not return a value, even though its return type is int. Correct the function so main prints the sum exactly once.",
+      "starterCode": "#include <iostream>\nusing namespace std;\n\nint add(int a, int b) {\n    cout << a + b;\n}\n\nint main() {\n    cout << add(2, 3);\n}"
+    },
+    "coding": {
+      "question": "Write a C++ function that returns the second-largest distinct element in a vector.",
+      "starterCode": "#include <iostream>\n#include <vector>\n#include <climits>\nusing namespace std;\n\nint secondLargest(vector<int> a) {\n    // Write your solution\n}\n\nint main() {\n    cout << secondLargest({4, 9, 2, 9, 7});\n}"
+    },
+    "explanation": {
+      "question": "Explain your C++ solution.",
+      "explanationQuestions": [
+        "How do you handle duplicates?",
+        "Why might INT_MIN be used as a sentinel?",
+        "What is the time complexity?"
+      ]
+    },
+    "modification": {
+      "question": "Modify the solution to return the third-largest distinct element.",
+      "starterCode": "int thirdLargest(vector<int> a) {\n    // Modify your solution\n}",
+      "modificationPrompt": "Return the third-largest distinct value without sorting the entire vector."
+    }
+  },
+  {
+    "skill": "Java",
+    "topic": "Java Fundamentals",
+    "language": "java",
+    "concept": {
+      "question": "For Java objects, which statement correctly describes the usual difference between equals() and ==?",
+      "options": [
+        {
+          "label": "A. equals() can compare logical equality; == compares references",
+          "value": "equals() can compare logical equality; == compares references"
+        },
+        {
+          "label": "B. Both always compare object contents",
+          "value": "Both always compare object contents"
+        },
+        {
+          "label": "C. == always invokes equals()",
+          "value": "== always invokes equals()"
+        },
+        {
+          "label": "D. equals() cannot be overridden",
+          "value": "equals() cannot be overridden"
+        }
+      ],
+      "correctAnswer": "A. equals() can compare logical equality; == compares references"
+    },
+    "output": {
+      "question": "What does the following Java expression print?\nint x = 5; System.out.println(x++ + ++x);",
+      "options": [
+        {
+          "label": "A. 10",
+          "value": "10"
+        },
+        {
+          "label": "B. 11",
+          "value": "11"
+        },
+        {
+          "label": "C. 12",
+          "value": "12"
+        },
+        {
+          "label": "D. 13",
+          "value": "13"
+        }
+      ],
+      "correctAnswer": "C. 12"
+    },
+    "debugMCQ": {
+      "question": "Why can structurally modifying a Java collection directly while iterating over it cause a ConcurrentModificationException?",
+      "options": [
+        {
+          "label": "A. Some iterators detect structural modifications outside the iterator",
+          "value": "Some iterators detect structural modifications outside the iterator"
+        },
+        {
+          "label": "B. Java forbids all loops over collections",
+          "value": "Java forbids all loops over collections"
+        },
+        {
+          "label": "C. Every collection is immutable",
+          "value": "Every collection is immutable"
+        },
+        {
+          "label": "D. The JVM automatically deletes the collection",
+          "value": "The JVM automatically deletes the collection"
+        }
+      ],
+      "correctAnswer": "A. Some iterators detect structural modifications outside the iterator"
+    },
+    "debugCode": {
+      "question": "The method below prints the sum but does not return an int, even though its return type is int. Correct the method so main prints the sum exactly once.",
+      "starterCode": "public class Main {\n    static int add(int a, int b) {\n        System.out.println(a + b);\n    }\n    public static void main(String[] args) {\n        System.out.println(add(4, 6));\n    }\n}"
+    },
+    "coding": {
+      "question": "Write a Java method that returns the second-largest distinct value in an integer array.",
+      "starterCode": "public class Main {\n    static int secondLargest(int[] arr) {\n        // Write your solution\n    }\n    public static void main(String[] args) {\n        System.out.println(secondLargest(new int[]{4,9,2,9,7}));\n    }\n}"
+    },
+    "explanation": {
+      "question": "Explain your Java array solution.",
+      "explanationQuestions": [
+        "How do you exclude duplicate values?",
+        "Why does the method return an int?",
+        "What is its time complexity?"
+      ]
+    },
+    "modification": {
+      "question": "Modify the method to return the third-largest distinct value.",
+      "starterCode": "static int thirdLargest(int[] arr) {\n    // Modify your solution\n}",
+      "modificationPrompt": "Handle duplicate values and identify the third-largest distinct element."
+    }
+  },
+  {
+    "skill": "Python",
+    "topic": "Python Fundamentals",
+    "language": "python",
+    "concept": {
+      "question": "What is the main difference between a Python list and a Python tuple?",
+      "options": [
+        {
+          "label": "A. Lists are mutable; tuples are immutable",
+          "value": "Lists are mutable; tuples are immutable"
+        },
+        {
+          "label": "B. Tuples can only contain numbers",
+          "value": "Tuples can only contain numbers"
+        },
+        {
+          "label": "C. Lists cannot be indexed",
+          "value": "Lists cannot be indexed"
+        },
+        {
+          "label": "D. Tuples are always dictionaries",
+          "value": "Tuples are always dictionaries"
+        }
+      ],
+      "correctAnswer": "A. Lists are mutable; tuples are immutable"
+    },
+    "output": {
+      "question": "What list is printed by the Python expression print([1, 2, 3][::-1])?",
+      "options": [
+        {
+          "label": "A. [1, 2, 3]",
+          "value": "[1, 2, 3]"
+        },
+        {
+          "label": "B. [3, 2, 1]",
+          "value": "[3, 2, 1]"
+        },
+        {
+          "label": "C. 3",
+          "value": "3"
+        },
+        {
+          "label": "D. Error",
+          "value": "Error"
+        }
+      ],
+      "correctAnswer": "B. [3, 2, 1]"
+    },
+    "debugMCQ": {
+      "question": "Why can using a mutable object such as items=[] as a Python function's default argument cause unexpected behavior across calls?",
+      "options": [
+        {
+          "label": "A. The same default list can be reused across calls",
+          "value": "The same default list can be reused across calls"
+        },
+        {
+          "label": "B. Python cannot create lists",
+          "value": "Python cannot create lists"
+        },
+        {
+          "label": "C. The function becomes a class",
+          "value": "The function becomes a class"
+        },
+        {
+          "label": "D. The argument is converted to a tuple",
+          "value": "The argument is converted to a tuple"
+        }
+      ],
+      "correctAnswer": "A. The same default list can be reused across calls"
+    },
+    "debugCode": {
+      "question": "The function below prints the sum and therefore returns None. Correct it so the function returns the sum and the final print displays that returned value.",
+      "starterCode": "def add(a, b):\n    print(a + b)\n\nresult = add(4, 6)\nprint(result)"
+    },
+    "coding": {
+      "question": "Write a function that returns the second-largest distinct number in a list.",
+      "starterCode": "def second_largest(values):\n    # Write your solution\n    pass\n\nprint(second_largest([4, 9, 2, 9, 7]))"
+    },
+    "explanation": {
+      "question": "Explain your Python solution.",
+      "explanationQuestions": [
+        "How does your solution handle duplicates?",
+        "What does return do compared with print?",
+        "What is the time complexity?"
+      ]
+    },
+    "modification": {
+      "question": "Modify your function to return the third-largest distinct number.",
+      "starterCode": "def third_largest(values):\n    # Modify your solution\n    pass",
+      "modificationPrompt": "Return the third-largest distinct number and account for duplicate values."
+    }
+  },
+  {
+    "skill": "DSA",
+    "topic": "Data Structures and Algorithms",
+    "language": "cpp",
+    "concept": {
+      "question": "What is the average time complexity of searching for a key in a well-distributed hash table?",
+      "options": [
+        {
+          "label": "A. O(1)",
+          "value": "O(1)"
+        },
+        {
+          "label": "B. O(log n)",
+          "value": "O(log n)"
+        },
+        {
+          "label": "C. O(n log n)",
+          "value": "O(n log n)"
+        },
+        {
+          "label": "D. O(n squared)",
+          "value": "O(n squared)"
+        }
+      ],
+      "correctAnswer": "A. O(1)"
+    },
+    "output": {
+      "question": "How many times is work() called by these nested loops?\nfor (i = 0; i < 4; i++) for (j = 0; j < 3; j++) work();",
+      "options": [
+        {
+          "label": "A. 4",
+          "value": "4"
+        },
+        {
+          "label": "B. 7",
+          "value": "7"
+        },
+        {
+          "label": "C. 12",
+          "value": "12"
+        },
+        {
+          "label": "D. 16",
+          "value": "16"
+        }
+      ],
+      "correctAnswer": "C. 12"
+    },
+    "debugMCQ": {
+      "question": "What condition must be true of the input data for standard binary search to work correctly?",
+      "options": [
+        {
+          "label": "A. The search range must be sorted",
+          "value": "The search range must be sorted"
+        },
+        {
+          "label": "B. The array must contain only positive numbers",
+          "value": "The array must contain only positive numbers"
+        },
+        {
+          "label": "C. The array length must be odd",
+          "value": "The array length must be odd"
+        },
+        {
+          "label": "D. Every value must be unique",
+          "value": "Every value must be unique"
+        }
+      ],
+      "correctAnswer": "A. The search range must be sorted"
+    },
+    "debugCode": {
+      "question": "Fix the binary search update so the search interval always shrinks.",
+      "starterCode": "int binarySearch(vector<int>& a, int target) {\n    int l = 0, r = (int)a.size() - 1;\n    while (l <= r) {\n        int mid = l + (r - l) / 2;\n        if (a[mid] == target) return mid;\n        if (a[mid] < target) l = mid;\n        else r = mid - 1;\n    }\n    return -1;\n}"
+    },
+    "coding": {
+      "question": "Implement binary search on a sorted vector and return the target index or -1.",
+      "starterCode": "#include <vector>\nusing namespace std;\n\nint binarySearch(const vector<int>& a, int target) {\n    // Write your solution\n}"
+    },
+    "explanation": {
+      "question": "Explain your binary search algorithm.",
+      "explanationQuestions": [
+        "Why must the input be sorted?",
+        "How does each iteration reduce the search space?",
+        "What are the time and space complexities?"
+      ]
+    },
+    "modification": {
+      "question": "Modify binary search to return the first occurrence of a target when duplicates exist.",
+      "starterCode": "int firstOccurrence(const vector<int>& a, int target) {\n    // Modify binary search\n}",
+      "modificationPrompt": "Continue searching left after finding the target and return its first index."
+    }
+  },
+  {
+    "skill": "Git & GitHub",
+    "topic": "Git Version Control",
+    "language": "text",
+    "concept": {
+      "question": "What is the purpose of creating a commit in Git?",
+      "options": [
+        {
+          "label": "A. To record a snapshot of staged changes",
+          "value": "To record a snapshot of staged changes"
+        },
+        {
+          "label": "B. To delete the remote repository",
+          "value": "To delete the remote repository"
+        },
+        {
+          "label": "C. To install project dependencies",
+          "value": "To install project dependencies"
+        },
+        {
+          "label": "D. To publish a website automatically",
+          "value": "To publish a website automatically"
+        }
+      ],
+      "correctAnswer": "A. To record a snapshot of staged changes"
+    },
+    "output": {
+      "question": "Which Git command displays the current working-tree and staging-area status?",
+      "options": [
+        {
+          "label": "A. git status",
+          "value": "git status"
+        },
+        {
+          "label": "B. git push",
+          "value": "git push"
+        },
+        {
+          "label": "C. git clone",
+          "value": "git clone"
+        },
+        {
+          "label": "D. git remote",
+          "value": "git remote"
+        }
+      ],
+      "correctAnswer": "A. git status"
+    },
+    "debugMCQ": {
+      "question": "You edited a tracked file, but the change is missing from your Git commit. What is the most likely reason?",
+      "options": [
+        {
+          "label": "A. The change was not staged",
+          "value": "The change was not staged"
+        },
+        {
+          "label": "B. Git cannot track text files",
+          "value": "Git cannot track text files"
+        },
+        {
+          "label": "C. A branch cannot contain files",
+          "value": "A branch cannot contain files"
+        },
+        {
+          "label": "D. Commits require deleting the repository",
+          "value": "Commits require deleting the repository"
+        }
+      ],
+      "correctAnswer": "A. The change was not staged"
+    },
+    "debugCode": {
+      "question": "Correct the command sequence so a changed file is staged and committed.",
+      "starterCode": "git status\ngit commit -m \"Fix assessment page\"\n# The changed file has not been staged"
+    },
+    "coding": {
+      "question": "Write the Git command sequence to initialize a repository, stage files and create the first commit.",
+      "starterCode": "# Write one command per line"
+    },
+    "explanation": {
+      "question": "Explain your Git command sequence.",
+      "explanationQuestions": [
+        "What is the difference between staging and committing?",
+        "What does a branch represent?",
+        "Why should secrets be excluded from version control?"
+      ]
+    },
+    "modification": {
+      "question": "Modify the workflow to create and switch to a feature branch before committing.",
+      "starterCode": "git status\ngit add .\ngit commit -m \"Update feature\"",
+      "modificationPrompt": "Add the commands to create and switch to a feature branch before staging and committing."
+    }
+  },
+  {
+    "skill": "TypeScript",
+    "topic": "TypeScript Types",
+    "language": "typescript",
+    "concept": {
+      "question": "What is the main benefit of TypeScript's static type checking during development?",
+      "options": [
+        {
+          "label": "A. It can catch certain type errors before runtime",
+          "value": "It can catch certain type errors before runtime"
+        },
+        {
+          "label": "B. It eliminates all runtime errors",
+          "value": "It eliminates all runtime errors"
+        },
+        {
+          "label": "C. It removes the need for testing",
+          "value": "It removes the need for testing"
+        },
+        {
+          "label": "D. It runs directly in every browser without compilation",
+          "value": "It runs directly in every browser without compilation"
+        }
+      ],
+      "correctAnswer": "A. It can catch certain type errors before runtime"
+    },
+    "output": {
+      "question": "Given the TypeScript type `type User = { name: string };`, which value satisfies this type?",
+      "options": [
+        {
+          "label": "A. { name: 'Asha' }",
+          "value": "{ name: 'Asha' }"
+        },
+        {
+          "label": "B. { age: 20 }",
+          "value": "{ age: 20 }"
+        },
+        {
+          "label": "C. { name: 10 }",
+          "value": "{ name: 10 }"
+        },
+        {
+          "label": "D. 'Asha'",
+          "value": "'Asha'"
+        }
+      ],
+      "correctAnswer": "A. { name: 'Asha' }"
+    },
+    "debugMCQ": {
+      "question": "A TypeScript variable has the union type string | number. Why can you not safely call a string-only method on it before narrowing its type?",
+      "options": [
+        {
+          "label": "A. The value might be a number",
+          "value": "The value might be a number"
+        },
+        {
+          "label": "B. Union types cannot contain strings",
+          "value": "Union types cannot contain strings"
+        },
+        {
+          "label": "C. TypeScript has no methods",
+          "value": "TypeScript has no methods"
+        },
+        {
+          "label": "D. All variables are automatically null",
+          "value": "All variables are automatically null"
+        }
+      ],
+      "correctAnswer": "A. The value might be a number"
+    },
+    "debugCode": {
+      "question": "Fix the function's return type and implementation so it returns a string greeting.",
+      "starterCode": "function greet(name: string): number {\n  return 'Hello, ' + name;\n}\n\nconsole.log(greet('Asha'));"
+    },
+    "coding": {
+      "question": "Write a typed function that returns the second-largest distinct number in an array.",
+      "starterCode": "function secondLargest(values: number[]): number {\n  // Write your solution\n  throw new Error('Not implemented');\n}\n\nconsole.log(secondLargest([4, 9, 2, 9, 7]));"
+    },
+    "explanation": {
+      "question": "Explain the types used in your TypeScript solution.",
+      "explanationQuestions": [
+        "What does number[] represent?",
+        "How could you represent the possibility of no second-largest value?",
+        "What errors can static typing catch here?"
+      ]
+    },
+    "modification": {
+      "question": "Modify the function to return the third-largest distinct number.",
+      "starterCode": "function thirdLargest(values: number[]): number {\n  // Modify your solution\n  throw new Error('Not implemented');\n}",
+      "modificationPrompt": "Return the third-largest distinct number and define how insufficient distinct values are handled."
+    }
+  }
+]

@@ -1,0 +1,182 @@
+
+.company-registration-page {
+  min-height: 100vh;
+  padding: 45px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f5f6fc;
+  font-family: inherit;
+}
+
+.company-registration-card {
+  width: 100%;
+  max-width: 650px;
+  background: #fff;
+  border: 1px solid #e8e8f0;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(35, 25, 75, 0.08);
+}
+
+.company-registration-header {
+  padding: 35px 30px;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(135deg, #7655e8, #5940c5);
+}
+
+.company-registration-icon {
+  width: 48px;
+  height: 48px;
+  margin: 0 auto 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.company-registration-header span {
+  font-size: 12px;
+  letter-spacing: 3px;
+  font-weight: 700;
+}
+
+.company-registration-header h1 {
+  margin: 16px 0 8px;
+  font-size: 29px;
+}
+
+.company-registration-header p {
+  margin: 0;
+  color: #eee9ff;
+  font-size: 14px;
+}
+
+.company-registration-body {
+  padding: 32px;
+}
+
+.company-registration-body h2 {
+  margin: 0 0 7px;
+  color: #20213a;
+  font-size: 21px;
+}
+
+.registration-subtitle {
+  margin: 0 0 25px;
+  color: #85879a;
+  font-size: 14px;
+}
+
+.registration-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 19px;
+}
+
+.registration-field label {
+  color: #303149;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.registration-field input,
+.registration-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 15px;
+  border: 1px solid #dedfeb;
+  border-radius: 9px;
+  outline: none;
+  background: #fff;
+  color: #25263d;
+  font: inherit;
+  font-size: 14px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.registration-field input:focus,
+.registration-field textarea:focus {
+  border-color: #7655e8;
+  box-shadow: 0 0 0 3px rgba(118, 85, 232, 0.12);
+}
+
+.registration-field textarea {
+  resize: vertical;
+  min-height: 105px;
+}
+
+.registration-submit-btn {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 9px;
+  background: #7051df;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.registration-submit-btn:hover {
+  background: #5c3dc9;
+  transform: translateY(-1px);
+}
+
+.registration-submit-btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.registration-alert {
+  padding: 13px 15px;
+  margin-bottom: 20px;
+  border-radius: 9px;
+  font-size: 14px;
+}
+
+.registration-alert.error {
+  background: #fff0f0;
+  color: #c03939;
+  border: 1px solid #ffd5d5;
+}
+
+.registration-alert.success {
+  background: #eaf8ef;
+  color: #21834b;
+  border: 1px solid #c9ecd5;
+}
+
+.registration-footer {
+  margin: 22px 0 0;
+  text-align: center;
+  color: #9293a3;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .company-registration-page {
+    padding: 20px 12px;
+    align-items: flex-start;
+  }
+
+  .company-registration-header {
+    padding: 28px 18px;
+  }
+
+  .company-registration-header h1 {
+    font-size: 24px;
+  }
+
+  .company-registration-body {
+    padding: 23px 18px;
+  }
+}
