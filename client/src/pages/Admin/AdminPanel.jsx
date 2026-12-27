@@ -239,6 +239,7 @@ import { useCallback, useEffect, useMemo, useState } from "react";
 import { useNavigate } from "react-router-dom";
 import "./AdminPanel.css";
 
+import API_BASE from "../../config/api.js";
 const API = `${API_BASE}/api/admin`;
 
 const EMPTY = {
