@@ -15,7 +15,7 @@ import About from "../pages/About/index";
 import Verification from "../company/Verification";
 // Authentication Pages
 import Login from "../pages/Auth/Login";
-import Signup from "../pages/Auth/Signup";
+import Signup from "../pages/Auth/signup.jsx";
 import ForgotPassword from "../pages/Auth/ForgotPassword";
 import StudentInvitations from "../company/StudentInvitations";
 // Common Components
@@ -33,7 +33,7 @@ import DailyAssessment from "../pages/DailyAssessment";
 import DailyResult from "../pages/DailyResult";
 import FinalAssessment from "../pages/FinalAssessment/FinalAssessment";
 import FinalResult from "../pages/FinalAssessment/FinalResult";
-import VerifyEmail from "../pages/Auth/verifyEmail.jsx";
+import VerifyEmail from "../pages/Auth/VerifyEmail.jsx";
 // Dashboard
 import Dashboard from "../pages/Dashboard/index.jsx";
 import Profile from"../pages/Profile/Profile.jsx";
