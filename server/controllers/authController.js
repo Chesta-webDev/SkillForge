@@ -417,10 +417,11 @@ const forgotPassword = async (req, res) => {
 
     // Gmail transporter
     const transporter = nodemailer.createTransport({
-      service: "gmail",
+      host: "smtp-relay.brevo.com",
+      port: 2525,
       auth: {
-        user: process.env.EMAIL_USER,
-        pass: process.env.EMAIL_PASS,
+        user: process.env.BREVO_USER,
+        pass: process.env.BREVO_PASS,
       },
     });
 
@@ -640,10 +641,11 @@ const hashEmailOtp = (otp) => {
 
 const sendEmailOtp = async (user, otp) => {
   const transporter = nodemailer.createTransport({
-    service: "gmail",
+    host: "smtp-relay.brevo.com",
+    port: 2525,
     auth: {
-      user: process.env.EMAIL_USER,
-      pass: process.env.EMAIL_PASS,
+      user: process.env.BREVO_USER,
+      pass: process.env.BREVO_PASS,
     },
   });
 
@@ -677,4 +679,3 @@ module.exports = {
   verifyEmailOtp,
   resendEmailOtp,
 };
-
